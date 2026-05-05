@@ -1,0 +1,37 @@
+[package]
+name = "arm"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+libc = "0.2"
+udev-iouring-device-ctx = { git = "https://github.com/w-utter/udev-iouring-device-context", features = ["raw"]}
+ethercrab-wire = {git = "https://github.com/w-utter/ethercrab", branch = "io_uring-backend"}
+
+
+sized-writer = { git = "https://github.com/w-utter/sized-writer" }
+amber-aios = { git = "https://github.com/w-utter/Amber-AIOS-Rust" }
+os_socketaddr = "0.2"
+nalgebra = "0.32"
+dual_quaternion = "0.2"
+quaternion = "1.0"
+protobuf = "3"
+shared-output = { git = "https://github.com/university-of-melbourne-rover-team/shared-output"}
+shared-input = { git = "https://github.com/university-of-melbourne-rover-team/shared-input" }
+
+thread-priority = "3.0"
+core_affinity = "0.8"
+
+ecat = {git = "https://github.com/w-utter/ecat"}
+
+ros2-client = {git = "https://github.com/w-utter/ros2-io_uring"}
+rustdds = {   git = "https://github.com/w-utter/rustdds-io_uring.git" }
+
+serde = {version = "1.0", features = ["derive"]}
+
+
+[build-dependencies]
+protobuf-codegen = "3"
+protoc-rust = "2"

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+message ArmControl {                             
+        int32 joy_x = 1;
+        int32 joy_y = 2;
+        int32 joy_z = 3;
+        uint32 button_map = 4;
+        enum Side {
+                LEFT = 0;
+                RIGHT = 1;
+        }
+        Side side = 5;
+}
